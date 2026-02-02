@@ -1,0 +1,25 @@
+# CatBoost training artifacts
+catboost_info/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+
+# Optional: uncomment if you don't want to track large binaries in git
+# churn_pipeline.pkl
